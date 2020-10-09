@@ -14,6 +14,8 @@ The output might be:
 
 Operations allowed in evaluation blocks (delimited by `&&`): `()^*/+-`, `sin`, `cos`, and `tan`.
 
+For counting numbers that have "infinite" precision, write the letter `c` instead of the number of significant figures.
+
 Usage of trig functions: `Answer: &&sin(a, r)&&` where `r` denotes radian mode and `d` denotes degree mode.
 
 (The above is not an example of a good question on Mutorials.)
