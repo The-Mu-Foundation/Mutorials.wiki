@@ -9,6 +9,7 @@ This syntax defines a variable `a`, with a value between 30 and 100, and with 3 
 
 The output might be:
 > Suppose you are in a car with a velocity of 45.2 kilometres per hour. How far will you travel in 1.3 hours?
+> 
 > Answer: 59 km/h
 
 Operations allowed in evaluation blocks (delimited by `&&`): `()^*/+-`, `sin`, `cos`, and `tan`.
