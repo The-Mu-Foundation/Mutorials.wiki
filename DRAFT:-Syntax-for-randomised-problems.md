@@ -18,6 +18,4 @@ For counting numbers that have "infinite" precision, write the letter `c` instea
 
 Usage of trig functions: `Answer: &&sin(a, r)&&` where `r` denotes radian mode and `d` denotes degree mode.
 
-*If you need to type a literal & anywhere, simply type `\&`.*
-
 (The above is not an example of a good question on Mutorials.)
