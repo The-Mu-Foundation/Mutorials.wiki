@@ -2,10 +2,10 @@ Example of a randomised problem:
 
 ```
 Suppose you are in a car with a velocity of &a=(30, 100, 3)& kilometres per hour. How far will you travel in &b=(1, 3, 2)& hours?
-Answer: &&a*b&&
+Answer: &&[a*b, 2]&&
 ```
 
-This syntax defines a variable `a`, with a value between 30 and 100, and with 3 significant figures. It also defines a value `b`, with a value between 1 and 3, and with 2 significant figures. The answer is defined as `a*b`, and the backend solves for the correct number of significant figures automatically. *Spaces are not optional*.
+This syntax defines a variable `a`, with a value between 30 and 100, and with 3 significant figures. It also defines a value `b`, with a value between 1 and 3, and with 2 significant figures. The answer is defined as `a*b`, with 2 sig figs. *Spaces are not optional*.
 
 **Variable names must be single-character, lowercase English characters.** (`[a-z]`)
 
