@@ -3,6 +3,13 @@ The Mutorials API is currently intended for usage by official apps. You will req
 All of the below documents are in JSON format.
 
 ### Create user account (sign up)
+The app needs to do some input validation. Enforce the following requirements:
+- length of username must be between 1 and 30 characters long
+- username may only contain letters, numbers underscore, hyphen, period, and tilde
+- password must be longer than 7 characters, and contain at least 1 number and 1 letter.
+- the age must be a number.
+- the email must conform to RFC 5322 (see `utils/functions/emailValidation.js` to find the correct regular expression).
+
 Your application will POST the user's details in the below format to the route `/api/signup`:
 ```json
 {
