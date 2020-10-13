@@ -48,7 +48,7 @@ A successful login will return the following:
     "user_code": "0abce0"
 }
 ```
-**Store the user code client-side, because you will need it for all future requests to the API.**
+**Store the user code client-side, because you will need it for all future requests to the API.** Don't call this function every time the user opens the app.
 
 An unsuccessful login will return the following:
 ```json
