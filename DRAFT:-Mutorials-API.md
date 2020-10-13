@@ -30,14 +30,17 @@ An unsuccessful signup will return the following:
 ```json
 {
     "success": true,
-    "error": "error"
+    "error": [
+        "error"
+    ]
 }
 ```
-List of possible errors:
+List of possible errors (may be both):
 ```
-"That username already exists."
-"That email already exists."
+"That username is already taken."
+"That email is already in use."
 ```
+Be sure to tell the user to check their email to validate it.
 
 ### Authenticate User
 Your application will POST the user's details in the below format to the route `/api/auth`:
@@ -61,7 +64,9 @@ An unsuccessful login will return the following:
 ```json
 {
     "success": false,
-    "error": "error"
+    "error": [
+        "error"
+    ]
 }
 ```
 List of possible errors:
