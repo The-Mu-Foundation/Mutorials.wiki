@@ -35,10 +35,18 @@ An unsuccessful signup will return the following:
     ]
 }
 ```
-List of possible errors (may be both):
+You will want to directly pass on these errors to the user. List of possible errors (may be all):
 ```
 "That username is already taken."
 "That email is already in use."
+"Your username is too long."
+"Please enter a username."
+"Allowed username characters: letters, numbers, underscore, hyphen, period, and tilde."
+"The password you entered does not meet the requirements."
+"The passwords did not match. Please try again."
+"The email you entered is not valid."
+"You must agree to the Terms of Service and Privacy Policy to register an account with us."
+"You must be at least 13 years old, or have permission from your parent, guardian, teacher, or school to use Mutorials."
 ```
 Be sure to tell the user to check their email to validate it.
 
@@ -69,7 +77,7 @@ An unsuccessful login will return the following:
     ]
 }
 ```
-List of possible errors:
+You will want to directly pass on these errors to the user. List of possible errors:
 ```
 "Incorrect email or password."
 ```
